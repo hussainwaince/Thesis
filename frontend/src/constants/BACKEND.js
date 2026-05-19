@@ -1,0 +1,1 @@
+export const BACKEND_URL = "https://collab-design-hussain-v1-0.onrender.com"
